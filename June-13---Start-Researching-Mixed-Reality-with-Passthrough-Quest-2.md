@@ -1,12 +1,12 @@
 
-June 13th 
+# June 13th 
 Today I decided to either go with AR snapchat lenses or Passthrough VR.
 
-- Step 1 make a new unity project.
+## Step 1 make a new unity project.
     ->Figure out if its even feasible to do this for 49 days straight.
     -> Research: basic how to even start.
 
-Research Links:
+### Research Links:
 
 For reference, the world beyond demo is a good starting spot.
 
@@ -21,9 +21,9 @@ Passthrough Starting [Skarredghost](https://skarredghost.com/2021/10/01/how-to-p
 [Oculus' Passthrough Info](https://developer.oculus.com/documentation/unity/unity-passthrough/)
 
 
-
-- Step 2 make a github repo 
+## Step 2
+make a github repo 
     (what youre seeing now!)
     
-- Step 3 - Brainstorm what I will make
+## Step 3 - Brainstorm what I will make
 (secrets to be documented as the week goes on)
