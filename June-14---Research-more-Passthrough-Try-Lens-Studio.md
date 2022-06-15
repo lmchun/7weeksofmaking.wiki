@@ -21,8 +21,9 @@ Lens Studio's Hello World
 
 ***
 
-## Research Youtube Videos:
+<!-- ## Research Youtube Videos:
 (will be added later)
+-->
 
 ## Blender&LenStudio - Rendering Optimization
 
@@ -53,6 +54,11 @@ What file formats allowed:
 * jpg (for textures)
 
 [Mushroom Tutorial Video](https://youtu.be/hBztmFHkNQo)
+
+Look mom I made this:
+![second-mushroom-toon](https://user-images.githubusercontent.com/29472755/173738840-3e073837-d45f-45b6-8097-27e84cda1fca.jpg)
+
+This is still in eevee, needs to be converted to a texture if possible.
 
 ### Further Questions:
 - (how) can I render animated textures?
