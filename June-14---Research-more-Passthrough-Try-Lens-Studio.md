@@ -19,11 +19,40 @@ I also downloaded Lens Studio to start looking into how to make lenses.
 <br>
 Lens Studio's Hello World
 
+***
+
 ## Research Youtube Videos:
 (will be added later)
 
-# Blender - Blending
+## Blender&LenStudio - Rendering Optimization
+
 - diving deep into toon shading videos.
+
+Initially doing research if I can even use shaders in lens studio (with baking to [RGB node](https://docs.blender.org/manual/en/latest/render/shader_nodes/converter/shader_to_rgb.html)).
+
+[Rendering Optimization Lens Studio](https://docs.snap.com/lens-studio/references/guides/lens-features/optimization/performance-and-optimization-details/)
+
+### Basics:
+
+- Frame Rate: Generally, you should target 30 FPS for your Lenses. Below are the minimum frame rate performance requirements
+- iOS: Lenses should run at 27 FPS at a minimum on iPhone 6 and higher
+- Android: Lenses should run at 15 FPS at a minimum on Samsung Galaxy S6 and higher
+- Memory: In Snapchat, Lenses should consume a maximum of 150 MB RAM memory. The optimal RAM memory we recommend is under 130 MB
+- Lens Size: Once submitted, Lenses should be no more than 8 MB . The Lens size is displayed in the Lens' 
+- Texture Size: No texture should exceed 2048 x 2048 resolution
+- 3D Models: Try to keep your models under 100,000 triangles , or 60,000 triangles for meshes with joints/skinning for best performance.
+
+(BTW, a lot of their documentation had broken links)
+
+<br>
+What file formats allowed:
+
+* obj
+* fbx
+* png (recommended)
+* jpg (for textures)
+
+[Mushroom Tutorial Video](https://youtu.be/hBztmFHkNQo)
 
 ## Documentation:
 
