@@ -20,8 +20,10 @@ I also downloaded Lens Studio to start looking into how to make lenses.
 Lens Studio's Hello World
 
 ## Research Youtube Videos:
-TBA
+(will be added later)
 
+# Blender - Blending
+- diving deep into toon shading videos.
 
 ## Documentation:
 
