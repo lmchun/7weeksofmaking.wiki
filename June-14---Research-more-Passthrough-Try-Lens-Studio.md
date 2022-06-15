@@ -54,6 +54,9 @@ What file formats allowed:
 
 [Mushroom Tutorial Video](https://youtu.be/hBztmFHkNQo)
 
+### Further Questions:
+- (how) can I render animated textures?
+
 ## Documentation:
 
 - Setting up the wiki
