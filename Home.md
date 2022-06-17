@@ -21,18 +21,36 @@ Here is where I document what I did each day!
 <!--[Day: 6 - June 18]()-->
 
 
-
 <!--# Week 2
 TBA
 -->
-<!-- [June 19](https://github.com/lmchun/7weeksofmaking/wiki/June-13---Start-Researching-Mixed-Reality-with-Passthrough-Quest-2) -->
+<!-- [Day: 7 - June 19](https://github.com/lmchun/7weeksofmaking/wiki/June-13---Start-Researching-Mixed-Reality-with-Passthrough-Quest-2) -->
 <br>
-<!-- [June 20](https://github.com/lmchun/7weeksofmaking/wiki/June-14---Research-more-about-Passthrough-and-Try-Lens-Studio)-->
+<!-- [Day: 8 - June 20](https://github.com/lmchun/7weeksofmaking/wiki/June-14---Research-more-about-Passthrough-and-Try-Lens-Studio)-->
 <br>
-<!--[June 21]()-->
+<!--[Day: 9 - June 21]()-->
 <br>
-<!--[June 22]()-->
+<!--[Day: 10 - June 22]()-->
 <br>
-<!--[June 23]()-->
+<!--[Day: 11 - June 23]()-->
 <br>
-<!--[June 24]()-->
+<!--[Day: 12 - June 24]()-->
+
+
+***
+
+
+<!--# Week 3
+TBA
+-->
+<!-- [Day: 7 - June 19](https://github.com/lmchun/7weeksofmaking/wiki/June-13---Start-Researching-Mixed-Reality-with-Passthrough-Quest-2) -->
+<br>
+<!-- [Day: 8 - June 20](https://github.com/lmchun/7weeksofmaking/wiki/June-14---Research-more-about-Passthrough-and-Try-Lens-Studio)-->
+<br>
+<!--[Day: 9 - June 21]()-->
+<br>
+<!--[Day: 10 - June 22]()-->
+<br>
+<!--[Day: 11 - June 23]()-->
+<br>
+<!--[Day: 12 - June 24]()-->
