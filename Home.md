@@ -1,10 +1,8 @@
-Welcome to the 7weeksofmaking wiki!
-
-Week 1
-
 # Welcome to the 7weeksofmaking wiki!
 
 Here is where I document what I did each day!
+
+An exploration of XR for 7 weeks.
 
 ## Week 1
 
