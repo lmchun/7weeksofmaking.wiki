@@ -22,3 +22,4 @@ Interesting Example of [Animated Image Targets](https://www.youtube.com/watch?v=
 
 
 One of my favorite AR creators going into her practice: [Heather Dunaway](https://youtu.be/JO1Qw-JTVqc)
+Another one of my favorite creators [Don Allen III channel](https://www.youtube.com/c/DonAllenIII)
