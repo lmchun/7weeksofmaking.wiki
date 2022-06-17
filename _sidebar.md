@@ -1,5 +1,4 @@
-## Topics: I cover
-
+## Topics:
 ### 
 Passthrough VR
 
