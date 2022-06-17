@@ -53,9 +53,11 @@ What file formats allowed:
 * png (recommended)
 * jpg (for textures)
 
+### Creating a Non-Photo Realistic (NPR) Shader: 
+
 [Mushroom Tutorial Video](https://youtu.be/hBztmFHkNQo)
 
-Look mom I made this:
+Look mom I made this.
 ![second-mushroom-toon](https://user-images.githubusercontent.com/29472755/173738840-3e073837-d45f-45b6-8097-27e84cda1fca.jpg)
 
 This is still in eevee, needs to be converted to a texture if possible.
