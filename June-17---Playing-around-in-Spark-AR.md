@@ -8,6 +8,9 @@ Today I played around with hand tracking, I was hoping I could have a 3D object 
 ### 2D Plane Hand Tracking
 <img width="718" alt="Screen Shot 2022-06-16 at 11 27 17 PM" src="https://user-images.githubusercontent.com/29472755/174219046-aa06633e-01f6-4a43-bff6-0a187e8d5f77.png">
 
+### Hand Tracking Resources:
+[one of the resources](https://www.youtube.com/watch?v=lfZa6ITaJg4&t=5s&ab_channel=TutoriaisdoKewin) (in Portuguese)
+
 ### Experimenting with Texture Nodes
 
 [Fur Example](https://www.youtube.com/watch?v=vXTDmFgTM5A&ab_channel=EddyAdams)
