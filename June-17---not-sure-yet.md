@@ -1,5 +1,7 @@
 # June 17
 
+Side Note: Do not have spark AR running with an animation and scale up the preview window, it will crash the app and take all your energy on your computer. My mouse stopped working on one of the ports, and I had to switch it over to another port.
+
 Today I played around with hand tracking, I was hoping I could have a 3D object on my hand.
 
 ### 2D Plane Hand Tracking
