@@ -12,13 +12,13 @@ Here is where I document what I did each day!
 <br>
  [June 14](https://github.com/lmchun/7weeksofmaking/wiki/June-14---Research-more-about-Passthrough-and-Try-Lens-Studio)
 <br>
-<!--[June 15]-->
+[June 15](https://github.com/lmchun/7weeksofmaking/wiki/June-15---Texture-Painting-and-Making-my-First-Custom-Lens)
 <br>
-<!--[June 16]-->
+[June 16](https://github.com/lmchun/7weeksofmaking/wiki/June-16--From-Snap-to-Spark)
 <br>
-<!--[June 17]-->
+<!--[June 17]()-->
 <br>
-<!--[June 18]-->
+<!--[June 18]()-->
 
 
 
