@@ -12,3 +12,13 @@ Today I played around with hand tracking, I was hoping I could have a 3D object 
 
 [Fur Example](https://www.youtube.com/watch?v=vXTDmFgTM5A&ab_channel=EddyAdams)
 I want to take this fur wiggle and make water ripples.
+
+
+### Research into Room/Spatial AR:
+[Louis Example](https://www.youtube.com/watch?v=8RVJmQPgyU4&t=847s&ab_channel=Doddz)
+
+
+Interesting Example of [Animated Image Targets](https://www.youtube.com/watch?v=HqFtUE0TqLA&ab_channel=CatalinaVillegas%3AIllustrationandARArt)
+
+
+One of my favorite AR creators going into her practice: [Heather Dunaway](https://youtu.be/JO1Qw-JTVqc)
